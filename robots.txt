@@ -1,0 +1,11 @@
+---
+layout: null
+permalink: /robots.txt
+---
+# Everything can be crawled. /admin/ isn't blocked here on purpose: it has
+# <meta name="robots" content="noindex"> (crawlers only see if they can load
+# it).
+User-agent: *
+Allow: /
+
+Sitemap: {{ '/sitemap.xml' | absolute_url }}

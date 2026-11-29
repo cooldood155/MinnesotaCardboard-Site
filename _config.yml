@@ -4,6 +4,23 @@ url: "https://mncardboard.com"
 email: evanreumann@mncardboard.com
 github_username: cooldood155
 author: Evan R. Reumann
+lang: en
+
+# The name search engines should know the site by (one word, so Google stops
+# reading "mncardboard" as a typo of "cardboard"), and its other names.
+# _includes/seo.html puts them in every page's head.
+brand: MNCardboard
+alt_names: ["Minnesota Cardboard", "MNCB", "mncb"]
+
+# The site's other places on the web, so search engines tie them to it. Add
+# every profile that links back here (Reddit, Instagram, X, ..).
+same_as:
+  - "https://github.com/cooldood155/MinnesotaCardboard-Site"
+
+# Search Console / Bing Webmaster Tools "HTML tag" codes (just the content="..."
+# part). Not needed if the domain is verified with a DNS record instead.
+google_site_verification: ""
+bing_site_verification: ""
 
 # "Report a problem" in the footer and on the home page (the issue forms).
 report_url: "https://github.com/cooldood155/MinnesotaCardboard-Site/issues/new/choose"

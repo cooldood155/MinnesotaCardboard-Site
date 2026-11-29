@@ -1,12 +1,14 @@
 ---
 layout: home
+seo_title: "MNCardboard (Minnesota Cardboard): Trading Card Collection App"
+description: "MNCardboard (Minnesota Cardboard, mncb) scans, sorts, prices and sells your trading cards: Magic: The Gathering, Pokémon, One Piece, Yu-Gi-Oh! and more. For Windows, macOS and Linux."
 ---
 
 <section class="home-hero">
   <div class="home-hero-text">
     <p class="home-hero-kicker">For anyone who loves trading cards</p>
     <h1 class="home-hero-title">Scan them, snap them, pick them from the list, or import them. <span>MNCB handles the rest.</span></h1>
-    <p class="home-hero-about">Minnesota Cardboard (<strong>mncb</strong>)
+    <p class="home-hero-about">Minnesota Cardboard (<strong>MNCardboard</strong>, or <strong>mncb</strong> for short)
     figures out every card, keeps track of it, tells you what it's worth, and
     can even sell it for you, the way <em>you</em> want it done.</p>
     <p class="home-hero-note">Already have pictures of your cards, or your

@@ -1,0 +1,31 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+{%- comment -%}
+  Every page search engines should know about: the pages, the posts and the
+  author pages. Leaves out pages with `noindex: true` or `sitemap: false`.
+  Submit it in Search Console and Bing Webmaster Tools (robots.txt points to it
+  also).
+{%- endcomment -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for p in site.html_pages %}
+  {%- if p.noindex or p.sitemap == false or p.url contains "/admin/" %}{% continue %}{% endif %}
+  <url>
+    <loc>{{ p.url | replace: "index.html", "" | absolute_url | xml_escape }}</loc>
+  </url>
+{%- endfor %}
+{%- for p in site.posts %}
+  {%- if p.noindex or p.sitemap == false %}{% continue %}{% endif %}
+  <url>
+    <loc>{{ p.url | absolute_url | xml_escape }}</loc>
+    <lastmod>{{ p.last_modified_at | default: p.date | date_to_xmlschema }}</lastmod>
+  </url>
+{%- endfor %}
+{%- for p in site.authors %}
+  <url>
+    <loc>{{ p.url | absolute_url | xml_escape }}</loc>
+  </url>
+{%- endfor %}
+</urlset>
