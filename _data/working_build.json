@@ -1,9 +1,9 @@
 {
   "version": "0.1.2",
-  "commit": "3565e52",
-  "built": "2026-11-28",
-  "built_at": "2026-11-28T22:53:47+00:00",
-  "works_until": "2026-12-28",
+  "commit": "ab31fc6",
+  "built": "2026-11-29",
+  "built_at": "2026-11-29T08:44:51+00:00",
+  "works_until": "2026-12-29",
   "days": 30,
   "downloads": [
     {
@@ -12,7 +12,7 @@
       "file": "MinnesotaCardboard-working-windows.zip",
       "url": "https://github.com/cooldood155/MinnesotaCardboard-Site/releases/download/working/MinnesotaCardboard-working-windows.zip",
       "size": "7.4 MB",
-      "sha256": "4abdd701246e05cee64ba2d5c53eced95d8d606f66b46d00436fd2073e1fb2f2",
+      "sha256": "e5e275968d97036954a9d248f1548ca7a427c4c7051b90544962f4f25964bc5a",
       "steps": [
         "Unzip it.",
         "Open the `bin` folder and run `mncb.exe`.",
@@ -25,7 +25,7 @@
       "file": "MinnesotaCardboard-working-macos.tar.gz",
       "url": "https://github.com/cooldood155/MinnesotaCardboard-Site/releases/download/working/MinnesotaCardboard-working-macos.tar.gz",
       "size": "4.1 MB",
-      "sha256": "6b60189d947ffb46d6049bb4fa8fcf33f83e07f424cbae187fda34b95f736342",
+      "sha256": "13bd920307026224001dc2b6f409aca08f27e5a9fe3d500bbe2a657fc7042fb0",
       "steps": [
         "Double-click it to unpack it.",
         "Open Terminal in the folder it made and run `xattr -dr com.apple.quarantine . && ./bin/mncb`",
@@ -38,12 +38,12 @@
       "file": "MinnesotaCardboard-working-linux.tar.gz",
       "url": "https://github.com/cooldood155/MinnesotaCardboard-Site/releases/download/working/MinnesotaCardboard-working-linux.tar.gz",
       "size": "17.4 MB",
-      "sha256": "435e465ceb89eb84c8a7781a4b8b2c77f5d64c42a9cbfe399a7f62d6c6212777",
+      "sha256": "87204661518c502f921f3de16e9b04f6cb06d9fc57138cd6627c9509b5894bf1",
       "steps": [
         "Unpack it with `tar xf`.",
         "Run `bin/mncb`."
       ]
     }
   ],
-  "changes": "#### Added\n\n- Setups for where new cards go: Keep it simple, A binder for each set, Good\n  ones apart, Playing: 4 of each, Selling and Played ones apart. One click\n  makes their places and rules, then change them any way you like.\n- Rules can fit a card's language, condition, name and how many of it you\n  have already (4 sends what's past a playset somewhere else), and several\n  finishes at once.\n- A rule can leave a card where it is, and add a note to it (\"Trade\").\n- Sets, rarities, finishes, languages and conditions in a rule are picked\n  from the game's real ones (as many as you like), or typed.\n- Better pricing: price from the higher or lower of market and the lowest\n  listing, or TCGplayer's middle listing; ask under it (-0.05); a most;\n  foils and holos at a % of their own; LP, MP, HP and DMG copies at a %; never\n  under what you paid.\n- Cheap and pricey cards can have rules of their own (\"Under $1.00: $0.25\n  each\", \"$20.00 or more: 85%\").\n- **Price All** and **Reset to Rules** on the Sell page (Undo puts them back).\n- A rule for where new cards go can price them too (85%, or 4.99).\n- A card with no picture of its own (made by hand, or from an mncb CSV before\n  the game's cards were in) shows the same card's from another printing.\n- Usage stats, only if you say yes (mncb asks once, and *Settings > Usage\n  stats* changes it): how much each part of mncb gets used, how long it\n  takes and what goes wrong. Never your cards, prices, files or anything you\n  type. **Show What's Sent** shows exactly what goes, and turning it off\n  forgets it all.\n\n#### Fixed\n\n- Importing the same file twice doubled every card. mncb remembers the files\n  it imported now: the same one again (any name, any folder) only tries the\n  rows that didn't go in the last time. Another file still adds all of its\n  cards. **Add Them Again** adds the same file's cards a second time anyway\n  (two of the same box).\n- Imported cards didn't stack. A row just like a copy you have (same card,\n  place, finish, condition and language, no price paid or notes) adds to it\n  now, the way adding cards by hand does."
+  "changes": "#### Added\n\n- Setups for where new cards go: Keep it simple, A binder for each set, Good\n  ones apart, Playing: 4 of each, Selling and Played ones apart. One click\n  makes their places and rules, then change them any way you like.\n- Rules can fit a card's language, condition, name and how many of it you\n  have already (4 sends what's past a playset somewhere else), and several\n  finishes at once.\n- A rule can leave a card where it is, and add a note to it (\"Trade\").\n- Sets, rarities, finishes, languages and conditions in a rule are picked\n  from the game's real ones (as many as you like), or typed.\n- Better pricing: price from the higher or lower of market and the lowest\n  listing, or TCGplayer's middle listing; ask under it (-0.05); a most;\n  foils and holos at a % of their own; LP, MP, HP and DMG copies at a %; never\n  under what you paid.\n- Cheap and pricey cards can have rules of their own (\"Under $1.00: $0.25\n  each\", \"$20.00 or more: 85%\").\n- **Price All** and **Reset to Rules** on the Sell page (Undo puts them back).\n- A rule for where new cards go can price them too (85%, or 4.99).\n- A card with no picture of its own (made by hand, or from an mncb CSV before\n  the game's cards were in) shows the same card's from another printing.\n  None in mncb? It's looked up by name (Magic on Scryfall, Pok\u00e9mon on\n  TCGdex, Yu-Gi-Oh! on YGOPRODeck) and kept as the card's own.\n- Usage stats, only if you say yes (mncb asks once, and *Settings > Usage\n  stats* changes it): how much each part of mncb gets used, how long it\n  takes and what goes wrong. Never your cards, prices, files or anything you\n  type. **Show What's Sent** shows exactly what goes, and turning it off\n  forgets it all.\n\n#### Fixed\n\n- Importing the same file twice doubled every card. mncb remembers the files\n  it imported now: the same one again (any name, any folder) only tries the\n  rows that didn't go in the last time. Another file still adds all of its\n  cards. **Add Them Again** adds the same file's cards a second time anyway\n  (two of the same box).\n- Imported cards didn't stack. A row just like a copy you have (same card,\n  place, finish, condition and language, no price paid or notes) adds to it\n  now, the way adding cards by hand does."
 }
