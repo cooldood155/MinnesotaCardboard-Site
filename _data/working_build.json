@@ -1,8 +1,8 @@
 {
   "version": "0.1.2",
-  "commit": "0e48704",
+  "commit": "d690ab5",
   "built": "2026-12-01",
-  "built_at": "2026-12-01T04:36:04+00:00",
+  "built_at": "2026-12-01T22:52:12+00:00",
   "works_until": "2026-12-31",
   "days": 30,
   "downloads": [
@@ -12,7 +12,7 @@
       "file": "MinnesotaCardboard-working-windows.zip",
       "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-windows.zip",
       "size": "7.4 MB",
-      "sha256": "468160892bf8c7c58fe248823aec15c9070584fbcdf6cd56c5307ce21e12e078",
+      "sha256": "e6b9cebaccca05c85162c412b9819ff54f569a5e6edfe497dcbd1ef086e31875",
       "steps": [
         "Unzip it.",
         "Open the `bin` folder and run `mncb.exe`.",
@@ -25,7 +25,7 @@
       "file": "MinnesotaCardboard-working-macos.tar.gz",
       "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-macos.tar.gz",
       "size": "4.1 MB",
-      "sha256": "0e3034822e6413492e57fe9f86e11b18d4ebc789edb984ebb5063c2107a2e216",
+      "sha256": "79a6a652d59cda34764aac456035d657b5ccf547c0182469ff96419005bf7531",
       "steps": [
         "Double-click it to unpack it.",
         "Open Terminal in the folder it made and run `xattr -dr com.apple.quarantine . && ./bin/mncb`",
@@ -38,7 +38,7 @@
       "file": "MinnesotaCardboard-working-linux.tar.gz",
       "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-linux.tar.gz",
       "size": "17.4 MB",
-      "sha256": "ba40924a079aa861f89e048bcec5667f68dc02002a76e0be17509770ebe2a96c",
+      "sha256": "ad15a663efa2ce1114b0da9c9f676642fd81311601671aea3dcad51a945fae0f",
       "steps": [
         "Unpack it with `tar xf`.",
         "Run `bin/mncb`."
@@ -50,7 +50,7 @@
       "file": "MinnesotaCardboard-working-android.apk",
       "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-android.apk",
       "size": "9.0 MB",
-      "sha256": "5b9eb24c3a4ed6cb5b07519e7e946603a887ef20adfbcc7cfe828524bf2bc6f7",
+      "sha256": "a189633b59390d4dcb2715cd2ca3bd779620067700e79c2f8761a180a4a2fe2f",
       "steps": [
         "Download it on the phone (open this page there).",
         "Tap the download to open it. If Android asks, let your browser install unknown apps (*Settings*, turn on *Allow from this source*, go back).",
