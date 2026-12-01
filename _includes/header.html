@@ -2,6 +2,8 @@
   The top of every page: the name (home), the pages in _config.yml's
   header_pages (in order) and the theme button (assets/js/theme-button.js).
   The page you're on is marked.
+  When the pages don't fit on one line, they go behind the Menu button
+  (assets/js/nav-menu.js). Without JavaScript they wrap onto more lines.
   Styles: _sass/_header.scss
 {%- endcomment -%}
 <header class="site-header">
@@ -11,7 +13,12 @@
       <span>{{ site.title | escape }}</span>
     </a>
 
-    <nav class="site-nav" aria-label="Pages">
+    <button type="button" class="menu-button" data-menu-button aria-controls="site-nav" aria-expanded="false">
+      <span class="menu-button-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span data-menu-label>Menu</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Pages">
       {%- for path in site.header_pages -%}
         {%- assign my_page = site.pages | where: "path", path | first -%}
         {%- if my_page.title -%}
@@ -25,3 +32,4 @@
     </nav>
   </div>
 </header>
+<script src="{{ '/assets/js/nav-menu.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
