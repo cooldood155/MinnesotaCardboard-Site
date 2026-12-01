@@ -42,9 +42,22 @@ permalink: /working-build/
     <span data-working-build-until>Works until {{ build.works_until | date: "%B %-d, %Y" }}</span>
     <a href="#working-build-changes">What's new in it</a>
   </div>
-  <p class="working-build-phone" data-working-build-phone hidden>On a phone or
-  tablet? Working builds are for computers (Windows, Mac or Linux) for now.
-  Send yourself this page and try it there!</p>
+  {%- assign android = build.downloads | where: "system", "Android" | first %}
+  {%- if android %}
+  <p class="working-build-phone" data-working-build-ios hidden>On an iPhone or
+  iPad? There's no iPhone or iPad version to test yet. If you have an Android
+  phone, there's one for it below (the .apk). The rest are for computers
+  (Windows, Mac or Linux), so send yourself this page and try it there!</p>
+  {%- else %}
+  <p class="working-build-phone" data-working-build-ios hidden>On an iPhone or
+  iPad? There's no iPhone or iPad version to test yet. Working builds are for
+  computers (Windows, Mac or Linux) for now. Send yourself this page and try it
+  there!</p>
+  {%- endif %}
+  <p class="working-build-phone" data-working-build-no-android hidden>On
+  Android? This working build doesn't have an Android version. It's for
+  computers (Windows, Mac or Linux), so send yourself this page and try it
+  there!</p>
   <p class="working-build-expired" data-working-build-expired hidden>This one
   has stopped working (working builds only last {{ build.days }} days). A new
   one comes with the next change, or <a href="{{ '/try/' | relative_url }}">try
@@ -54,7 +67,7 @@ permalink: /working-build/
     {%- for download in build.downloads %}
     {%- assign system = download.system | downcase %}
     <section class="working-build-download" data-system="{{ system }}">
-      <p class="working-build-yours" hidden>Your computer</p>
+      <p class="working-build-yours" hidden>{% if system == "android" %}Your phone{% else %}Your computer{% endif %}</p>
       <h2>{{ download.system }}</h2>
       <p class="working-build-needs">{{ download.needs }}</p>
       <a class="working-build-button" href="{{ download.url }}">Download for {{ download.system }}</a>
@@ -159,16 +172,20 @@ permalink: /working-build/
 <script src="{{ '/assets/js/copy-button.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 <script>
   (function () {
-    // Puts the download for the visitor's computer first, and says so.
-    // Phones, tablets and Chromebooks don't get one (and phones get a note).
+    // Puts the download for the visitor's computer (or Android phone) first,
+    // and says so. iPhones and iPads get a note (there's no iOS build yet),
+    // and so do Android phones when this build has no .apk. Chromebooks
+    // don't get one.
     var downloads = document.querySelector("[data-working-build-downloads]");
     if (downloads) {
       var platform = ((navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "").toLowerCase();
       var agent = (navigator.userAgent || "").toLowerCase();
       var touchMac = /mac/.test(platform) && navigator.maxTouchPoints > 1; // iPads say "Mac"
       var system = "";
-      if (/android|iphone|ipad|ipod/.test(agent + " " + platform) || touchMac) {
-        document.querySelector("[data-working-build-phone]").hidden = false;
+      if (/iphone|ipad|ipod/.test(agent + " " + platform) || touchMac) {
+        document.querySelector("[data-working-build-ios]").hidden = false;
+      } else if (/android/.test(agent + " " + platform)) {
+        system = "android";
       } else if (/cros|chrome os/.test(agent + " " + platform)) {
         system = "";
       } else if (/mac/.test(platform)) {
@@ -183,6 +200,8 @@ permalink: /working-build/
         downloads.insertBefore(mine, downloads.firstChild);
         mine.classList.add("is-yours");
         mine.querySelector(".working-build-yours").hidden = false;
+      } else if (system == "android") {
+        document.querySelector("[data-working-build-no-android]").hidden = false;
       }
     }
 
