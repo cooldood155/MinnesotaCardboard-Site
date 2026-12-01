@@ -9,4 +9,4 @@ is under
 [Report a Problem](https://mncardboard.com/help/#report-a-problem).
 
 Every issue, and what's being worked on:
-[the project board](https://github.com/users/cooldood155/projects/6).
+[the project board](https://github.com/orgs/mncardboard/projects/1).

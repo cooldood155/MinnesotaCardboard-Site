@@ -21,6 +21,6 @@
 		// Sites whose pages can send hits
 		"ALLOWED_ORIGINS": "https://mncardboard.com,http://localhost:4000,http://127.0.0.1:4000",
 		// Its releases' download counts
-		"RELEASES_REPO": "cooldood155/MinnesotaCardboard-Site"
+		"RELEASES_REPO": "mncardboard/MNCardboard"
 	}
 }

@@ -53,7 +53,7 @@ reporting, not only what's broken.
 
 ## Reporting
 
-[The forms](https://github.com/cooldood155/MinnesotaCardboard-Site/issues/new/choose)
+[The forms](https://github.com/mncardboard/MNCardboard/issues/new/choose)
 (*Help > Report a Problem* in the app). No GitHub account? Email
 [qa@mncardboard.com](mailto:qa@mncardboard.com) and it'll go in the forms
 for you.

@@ -2,7 +2,7 @@
 
 backend:
   name: github
-  repo: cooldood155/MinnesotaCardboard-Site
+  repo: mncardboard/MNCardboard
   branch: main
   # cms-auth/ sign-in worker
   base_url: https://mncardboard-cms-auth.evanrileyreumann.workers.dev

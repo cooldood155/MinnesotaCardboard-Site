@@ -43,11 +43,11 @@ google_site_verification: ""
 bing_site_verification: ""
 
 # "Report a problem" in the footer and on the home page (the issue forms).
-report_url: "https://github.com/cooldood155/MinnesotaCardboard-Site/issues/new/choose"
+report_url: "https://github.com/mncardboard/MNCardboard/issues/new/choose"
 
 # The project board: every issue and what's being worked on (the footer, the
 # roadmap, the help pages, the home page and the build pages).
-board_url: "https://github.com/users/cooldood155/projects/6"
+board_url: "https://github.com/orgs/mncardboard/projects/1"
 
 include: [".well-known"]
 

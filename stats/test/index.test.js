@@ -58,7 +58,7 @@ beforeEach(() => {
   env = {
     DB: new FakeD1(),
     ALLOWED_ORIGINS: `${SITE},http://localhost:4000`,
-    RELEASES_REPO: "cooldood155/MinnesotaCardboard-Site",
+    RELEASES_REPO: "mncardboard/MNCardboard",
   };
 });
 
@@ -259,7 +259,7 @@ test("GitHub's download counts, once a day", async () => {
   releases[0].assets[0].download_count = 41;
   await withGitHub(Response.json(releases), () => worker.scheduled({}, env));
 
-  assert.match(asked[0] ?? "", /repos\/cooldood155\/MinnesotaCardboard-Site\/releases/);
+  assert.match(asked[0] ?? "", /repos\/mncardboard\/MNCardboard\/releases/);
   const rows = env.DB.rows("SELECT tag, file, count FROM release_downloads ORDER BY asset");
   assert.deepEqual(rows.map((row) => ({ ...row })), [
     { tag: "app", file: "MinnesotaCardboard-0.1.2-test-windows.zip", count: 41 },

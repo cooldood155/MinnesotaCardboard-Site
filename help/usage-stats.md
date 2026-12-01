@@ -10,7 +10,7 @@ permalink: /help/usage-stats/
 The app and this site count how they're used, so I know what to fix and
 speed up first. They never say who you are, and the app never sends your
 cards. Everything below is all there is. The code that keeps it is public
-([`stats/`](https://github.com/cooldood155/MinnesotaCardboard-Site/tree/main/stats)
+([`stats/`](https://github.com/mncardboard/MNCardboard/tree/main/stats)
 in the site's repo). The app's code isn't, but *Show What's Sent* shows
 exactly what it sends.
 

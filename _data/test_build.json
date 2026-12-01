@@ -9,7 +9,7 @@
       "system": "Windows",
       "needs": "64-bit Windows.",
       "file": "MinnesotaCardboard-0.1.2-test-windows.zip",
-      "url": "https://github.com/cooldood155/MinnesotaCardboard-Site/releases/download/app/MinnesotaCardboard-0.1.2-test-windows.zip",
+      "url": "https://github.com/mncardboard/MNCardboard/releases/download/app/MinnesotaCardboard-0.1.2-test-windows.zip",
       "size": "7.1 MB",
       "sha256": "4787e90f5171c610532320b316f9e3fdc9c9779467c603b930ec247c9c75def8",
       "steps": [
@@ -22,7 +22,7 @@
       "system": "macOS",
       "needs": "A Mac with Apple silicon (M1 or newer).",
       "file": "MinnesotaCardboard-0.1.2-test-macos.tar.gz",
-      "url": "https://github.com/cooldood155/MinnesotaCardboard-Site/releases/download/app/MinnesotaCardboard-0.1.2-test-macos.tar.gz",
+      "url": "https://github.com/mncardboard/MNCardboard/releases/download/app/MinnesotaCardboard-0.1.2-test-macos.tar.gz",
       "size": "4.0 MB",
       "sha256": "2c572b7b7bf78aa8f26b5e45cb583cebcb2e9a1b2e4a508b56f1a5455449a03d",
       "steps": [
@@ -35,7 +35,7 @@
       "system": "Linux",
       "needs": "x86_64 with GTK 3 and glibc 2.39 or newer (Ubuntu 24.04, Fedora 40, Debian 13, etc.).",
       "file": "MinnesotaCardboard-0.1.2-test-linux.tar.gz",
-      "url": "https://github.com/cooldood155/MinnesotaCardboard-Site/releases/download/app/MinnesotaCardboard-0.1.2-test-linux.tar.gz",
+      "url": "https://github.com/mncardboard/MNCardboard/releases/download/app/MinnesotaCardboard-0.1.2-test-linux.tar.gz",
       "size": "17.2 MB",
       "sha256": "cc8780c9a3ad4c040b1ec983f85943e495947a20e568844330a8c985c1cc46ac",
       "steps": [

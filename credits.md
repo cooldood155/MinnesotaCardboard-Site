@@ -29,7 +29,7 @@ view the Credits uses.
   ([pokemon-tcg-data](https://github.com/PokemonTCG/pokemon-tcg-data), MIT
   License): the big pictures of Pokémon cards.
 - **The card catalogs** mncb downloads (this site's
-  [catalog release](https://github.com/cooldood155/MinnesotaCardboard-Site/releases/tag/catalog))
+  [catalog release](https://github.com/mncardboard/MNCardboard/releases/tag/catalog))
   are made from that data every day. They're free.
 - **Look It Up** (in the app) only opens links to TCGplayer, eBay,
   Cardmarket, PriceCharting and Scryfall. Nothing is copied from those sites.

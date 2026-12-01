@@ -250,4 +250,4 @@ failing check you forgot to run never goes live.
 `tsconfig.json` only allows JavaScript up to ES2020; using something newer
 results in a type error, preventing scripts/pages that break in older browsers.
 
-[repo]: https://github.com/cooldood155/MinnesotaCardboard-Site
+[repo]: https://github.com/mncardboard/MNCardboard

@@ -118,11 +118,11 @@ Found something wrong, or have an idea? Email me at
 
 ## Try it
 
-- **Windows:** [MinnesotaCardboard-0.1.2-test-windows.zip](https://github.com/cooldood155/MinnesotaCardboard-Site/releases/download/app/MinnesotaCardboard-0.1.2-test-windows.zip) (7.1 MB). Unzip it, run `bin/mncb.exe`. Windows may say it doesn't know the app (it isn't signed yet): *More info* > *Run anyway*.
+- **Windows:** [MinnesotaCardboard-0.1.2-test-windows.zip](https://github.com/mncardboard/MNCardboard/releases/download/app/MinnesotaCardboard-0.1.2-test-windows.zip) (7.1 MB). Unzip it, run `bin/mncb.exe`. Windows may say it doesn't know the app (it isn't signed yet): *More info* > *Run anyway*.
   SHA-256: `4787e90f5171c610532320b316f9e3fdc9c9779467c603b930ec247c9c75def8`
-- **macOS:** [MinnesotaCardboard-0.1.2-test-macos.tar.gz](https://github.com/cooldood155/MinnesotaCardboard-Site/releases/download/app/MinnesotaCardboard-0.1.2-test-macos.tar.gz) (4.0 MB). Apple silicon (M1 or newer). Double-click it, then in Terminal (in the folder it made): `xattr -dr com.apple.quarantine . && ./bin/mncb` (macOS blocks apps that aren't notarized yet).
+- **macOS:** [MinnesotaCardboard-0.1.2-test-macos.tar.gz](https://github.com/mncardboard/MNCardboard/releases/download/app/MinnesotaCardboard-0.1.2-test-macos.tar.gz) (4.0 MB). Apple silicon (M1 or newer). Double-click it, then in Terminal (in the folder it made): `xattr -dr com.apple.quarantine . && ./bin/mncb` (macOS blocks apps that aren't notarized yet).
   SHA-256: `2c572b7b7bf78aa8f26b5e45cb583cebcb2e9a1b2e4a508b56f1a5455449a03d`
-- **Linux:** [MinnesotaCardboard-0.1.2-test-linux.tar.gz](https://github.com/cooldood155/MinnesotaCardboard-Site/releases/download/app/MinnesotaCardboard-0.1.2-test-linux.tar.gz) (17.2 MB). x86_64, GTK 3 (any desktop has it), glibc 2.39 or newer (e.g., Ubuntu 24.04, Fedora 40, Debian 13). `tar xf` it, run `bin/mncb`.
+- **Linux:** [MinnesotaCardboard-0.1.2-test-linux.tar.gz](https://github.com/mncardboard/MNCardboard/releases/download/app/MinnesotaCardboard-0.1.2-test-linux.tar.gz) (17.2 MB). x86_64, GTK 3 (any desktop has it), glibc 2.39 or newer (e.g., Ubuntu 24.04, Fedora 40, Debian 13). `tar xf` it, run `bin/mncb`.
   SHA-256: `cc8780c9a3ad4c040b1ec983f85943e495947a20e568844330a8c985c1cc46ac`
 
 Nothing gets installed. A test build keeps its own collection and settings

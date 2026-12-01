@@ -10,9 +10,9 @@ permalink: /roadmap/
 Where mncb is going, in the order I'm planning it. No dates: a version is out
 when it's ready (dates are set as goals internally but may not be met so they
 are kept private). What's in each version exactly is its
-[milestone](https://github.com/cooldood155/MinnesotaCardboard-Site/milestones),
+[milestone](https://github.com/mncardboard/MNCardboard/milestones),
 and every bug and idea is an
-[issue](https://github.com/cooldood155/MinnesotaCardboard-Site/issues) you
+[issue](https://github.com/mncardboard/MNCardboard/issues) you
 can follow (or add to). What I'm working on right now is on
 [the project board]({{ site.board_url }}).
 

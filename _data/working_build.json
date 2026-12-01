@@ -10,7 +10,7 @@
       "system": "Windows",
       "needs": "64-bit Windows.",
       "file": "MinnesotaCardboard-working-windows.zip",
-      "url": "https://github.com/cooldood155/MinnesotaCardboard-Site/releases/download/working/MinnesotaCardboard-working-windows.zip",
+      "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-windows.zip",
       "size": "7.4 MB",
       "sha256": "468160892bf8c7c58fe248823aec15c9070584fbcdf6cd56c5307ce21e12e078",
       "steps": [
@@ -23,7 +23,7 @@
       "system": "macOS",
       "needs": "A Mac with Apple silicon (M1 or newer).",
       "file": "MinnesotaCardboard-working-macos.tar.gz",
-      "url": "https://github.com/cooldood155/MinnesotaCardboard-Site/releases/download/working/MinnesotaCardboard-working-macos.tar.gz",
+      "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-macos.tar.gz",
       "size": "4.1 MB",
       "sha256": "0e3034822e6413492e57fe9f86e11b18d4ebc789edb984ebb5063c2107a2e216",
       "steps": [
@@ -36,7 +36,7 @@
       "system": "Linux",
       "needs": "x86_64 with GTK 3 and glibc 2.39 or newer (Ubuntu 24.04, Fedora 40, Debian 13, etc.).",
       "file": "MinnesotaCardboard-working-linux.tar.gz",
-      "url": "https://github.com/cooldood155/MinnesotaCardboard-Site/releases/download/working/MinnesotaCardboard-working-linux.tar.gz",
+      "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-linux.tar.gz",
       "size": "17.4 MB",
       "sha256": "ba40924a079aa861f89e048bcec5667f68dc02002a76e0be17509770ebe2a96c",
       "steps": [
@@ -48,7 +48,7 @@
       "system": "Android",
       "needs": "Android 8.0 or newer, phone or tablet.",
       "file": "MinnesotaCardboard-working-android.apk",
-      "url": "https://github.com/cooldood155/MinnesotaCardboard-Site/releases/download/working/MinnesotaCardboard-working-android.apk",
+      "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-android.apk",
       "size": "9.0 MB",
       "sha256": "5b9eb24c3a4ed6cb5b07519e7e946603a887ef20adfbcc7cfe828524bf2bc6f7",
       "steps": [

@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Already reported? See every issue on the project board
-    url: https://github.com/users/cooldood155/projects/6
+    url: https://github.com/orgs/mncardboard/projects/1
     about: Every bug and idea, and what's being worked on. Add to an issue that's already there instead of making a new one.
   - name: No GitHub account? Need to send something private? Email me at evanreumann@mncardboard.com
     url: https://mail.google.com/mail/?view=cm&fs=1&to=evanreumann@mncardboard.com

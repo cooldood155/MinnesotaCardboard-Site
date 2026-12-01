@@ -13,11 +13,11 @@
 [![phones](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/phones.yml/badge.svg)](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/phones.yml)
 [![working-build](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/working-build.yml/badge.svg)](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/working-build.yml)
 
-**MinnesotaCardboard-Site (current) Repository Badges:**
+**MNCardboard (current) Repository Badges:**
 
-[![Deploy site](https://github.com/cooldood155/MinnesotaCardboard-Site/actions/workflows/jekyll-gh-pages.yml/badge.svg?branch=main)](https://github.com/cooldood155/MinnesotaCardboard-Site/actions/workflows/jekyll-gh-pages.yml)
+[![Deploy site](https://github.com/mncardboard/MNCardboard/actions/workflows/jekyll-gh-pages.yml/badge.svg?branch=main)](https://github.com/mncardboard/MNCardboard/actions/workflows/jekyll-gh-pages.yml)
 
-# MinnesotaCardboard-Site
+# MNCardboard
 
 The source for [mncardboard.com](https://mncardboard.com), the website for
 Minnesota Cardboard (**MNCB**): an inventory app for trading card collections
@@ -29,7 +29,7 @@ Linux.
   potential.
 
 Every issue (the app's and the site's) and what's being worked on:
-[the project board](https://github.com/users/cooldood155/projects/6).
+[the project board](https://github.com/orgs/mncardboard/projects/1).
 
 ## What the Site Is Currently Capable Of
 

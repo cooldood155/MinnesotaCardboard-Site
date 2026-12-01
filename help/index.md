@@ -23,4 +23,4 @@ permalink: /help/
 {% include report-a-problem.md %}
 
 How everyone's expected to treat each other in the issues and emails:
-[the code of conduct](https://github.com/cooldood155/MinnesotaCardboard-Site/blob/main/CODE_OF_CONDUCT.md).
+[the code of conduct](https://github.com/mncardboard/MNCardboard/blob/main/CODE_OF_CONDUCT.md).

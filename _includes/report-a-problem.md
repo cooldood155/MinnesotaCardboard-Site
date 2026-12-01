@@ -14,7 +14,7 @@
   and I'll put it in the forms for you.
 - **Something private** (your collection, a purchase, an account):
   [{{ site.email }}](mailto:{{ site.email }}). It won't be posted.
-- **A security problem:** [how to tell me privately](https://github.com/{{ site.github_username }}/MinnesotaCardboard-Site/blob/main/SECURITY.md),
+- **A security problem:** [how to tell me privately](https://github.com/mncardboard/MNCardboard/blob/main/SECURITY.md),
   never a public issue.
 
 **All issues** and **what's being worked on** are on [mncb's project board]({{ site.board_url }}).
