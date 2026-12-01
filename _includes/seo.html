@@ -68,7 +68,7 @@
       "logo": "{{ '/assets/images/android-chrome-512x512.png' | absolute_url }}",
       "email": {{ site.email | jsonify }},
       "founder": { "@type": "Person", "name": {{ site.author | jsonify }} },
-      "sameAs": {{ site.same_as | jsonify }}
+      "sameAs": {{ site.socials | map: "url" | jsonify }}
     }
   ]
 }

@@ -1,6 +1,7 @@
 {%- comment -%}
   The bottom of every page: who makes it and how to reach them, Don't Count
-  My Visits (assets/js/stats-choice.js), the pages, and the legal line (mncb's
+  My Visits (assets/js/stats-choice.js), the pages, mncb's socials
+  (site.socials), and the legal line (mncb's
   names are my trademarks, and the cards, the prices and the games belong to
   their owners). Only change ™ to ® once the USPTO registers a name.
   Styles: _sass/_footer.scss, _sass/_usage-stats.scss
@@ -37,6 +38,14 @@
         <li><a href="{{ '/help/usage-stats/' | relative_url }}">Usage stats (what's counted)</a></li>
       </ul>
     </div>
+
+    {%- if site.socials %}
+    <ul class="footer-socials">
+      {%- for social in site.socials %}
+      <li><a href="{{ social.url }}" rel="me">{{ social.name | escape }}</a></li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
 
     <p class="footer-legal">MNCardboard™, Minnesota Cardboard™ and mncb™ are
     trademarks of {{ site.author | escape }}. Cards and pictures from Scryfall, TCGplayer

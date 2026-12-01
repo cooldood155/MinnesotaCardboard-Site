@@ -30,6 +30,16 @@ Styled Files:
   list-style: none;
 }
 
+.footer-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.25rem;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  list-style: none;
+  font-weight: 700;
+}
+
 .footer-legal {
   margin: 0;
   padding-top: 1.25rem;
