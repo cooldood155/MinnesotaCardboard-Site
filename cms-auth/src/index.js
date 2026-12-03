@@ -59,11 +59,14 @@ async function finishSignIn(request, url, env) {
       redirect_uri: `${url.origin}/callback`,
     }),
   });
-  const data = await response.json();
+  const data = await response.json().catch(() => ({}));
 
   if (!data.access_token) {
+    // shows in `npx wrangler tail` and NO SECRETES
+    console.log("No token from GitHub:", response.status, data.error, data.error_description);
+    const reason = data.error_description ?? data.error ?? `HTTP ${response.status}`;
     return sendResult(env, "error", {
-      message: data.error_description ?? "GitHub didn't send back a token.",
+      message: `GitHub didn't send back a token (${reason}).`,
     });
   }
   return sendResult(env, "success", { token: data.access_token, provider: "github" });
