@@ -1,7 +1,7 @@
 name: "Site: new idea"
 description: Something mncardboard.com should do, or do better.
-title: "[Idea]: "
-labels: ["idea", "site", "tester", "triage"]
+type: Feature
+labels: ["tester"]
 body:
   - type: markdown
     attributes:

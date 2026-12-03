@@ -1,13 +1,12 @@
 name: "Task (developers)"
 description: Work that isn't a bug or an idea (a cleanup, a refactor, CI, docs). For people working on mncb.
-title: "[Task]: "
-labels: ["task", "triage"]
+type: Task
 body:
   - type: markdown
     attributes:
       value: |
         For people working on mncb. Found a bug or have an idea? Use one of those forms instead.
-        How issues are tracked: docs/WORKFLOW.md (in the app's repo). Where each one's at: [the project board](https://github.com/orgs/mncardboard/projects/1).
+        How issues are tracked: HOW-WE-WORK.md and TRIAGE.md (in the ops repo). Where each one's at: [the project board](https://github.com/orgs/mncardboard/projects/1).
 
   - type: textarea
     id: why
@@ -38,6 +37,8 @@ body:
         - core
         - catalog
         - site
+        - bot
+        - business
     validations:
       required: true
 

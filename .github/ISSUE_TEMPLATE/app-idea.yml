@@ -1,7 +1,7 @@
 name: "App: new idea"
 description: Something the desktop app should do, or do better.
-title: "[Idea]: "
-labels: ["idea", "app", "tester", "triage"]
+type: Feature
+labels: ["tester"]
 body:
   - type: markdown
     attributes:
