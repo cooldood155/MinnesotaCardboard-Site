@@ -1,6 +1,7 @@
 ---
 title: A new home page, a Try it page, and red!
 date: 2026-11-10 23:15 -0600
+last_modified_at: 2026-12-03 15:20 -0600
 topic: website
 authors:
   - Evan R. Reumann
@@ -36,3 +37,6 @@ I also fixed a bunch of typos, and added a note to
 plan changed.
 
 Found something wrong, or have an idea? [Tell me here]({{ site.report_url }})!
+
+**Update (Dec 3):** setups stay free, and so do price rules. What will be paid
+(and what never will) is on [How mncb makes money](/money/).

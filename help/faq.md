@@ -23,13 +23,19 @@ Windows, macOS and Linux. Android and iPhone/iPad are coming: I'm working
 on them, but they don't work yet.
 
 **Is it free?**
-Right now, yes: everything. Later, some seller tools might be paid. Adding,
-keeping track, prices, backups and exports will always be free, with no
-limits.
+Yes. Adding, scanning, keeping track, prices, backups and exports will always
+be free, with no limits and no ads. Later, **mncb Seller** (selling on every
+store at once, profit, SKUs) will be paid. How mncb pays for itself:
+[How mncb makes money](/money/).
 
 **Is it finished?**
+{% if site.data.release -%}
+Not yet. {{ site.data.release.version }} is the newest release: it's safe for
+your real collection, and it's still growing fast.
+{%- else -%}
 No. It's a test build: things will change and some things won't work right
-yet. What's new is on [the news page](https://mncardboard.com/news/), and
+yet.
+{%- endif %} What's new is on [the news page](https://mncardboard.com/news/), and
 what I'm working on is on [the project board]({{ site.board_url }}).
 
 **Do I have to type my cards in?**

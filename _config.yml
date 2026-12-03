@@ -45,6 +45,10 @@ bing_site_verification: ""
 # "Report a problem" in the footer and on the home page (the issue forms).
 report_url: "https://github.com/mncardboard/MNCardboard/issues/new/choose"
 
+# GitHub Sponsors (https://github.com/sponsors/mncardboard once it's
+# approved). Empty: /money/ says it's coming soon.
+sponsors_url: ""
+
 # The project board: every issue and what's being worked on (the footer, the
 # roadmap, the help pages, the home page and the build pages).
 board_url: "https://github.com/orgs/mncardboard/projects/1"
