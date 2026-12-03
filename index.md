@@ -1,7 +1,7 @@
 ---
 layout: home
 seo_title: "MNCardboard (Minnesota Cardboard): Trading Card Collection App"
-description: "MNCardboard (Minnesota Cardboard, mncb) scans, sorts, prices and sells your trading cards: Magic: The Gathering, Pokémon, One Piece, Yu-Gi-Oh! and more. For Windows, macOS and Linux."
+description: "MNCardboard (Minnesota Cardboard, mncb) scans, sorts, prices and sells your trading cards: Magic: The Gathering, Pokémon, One Piece, Yu-Gi-Oh! and more. For Windows, macOS and Linux, with Android and iPhone on the way."
 ---
 
 <section class="home-hero">
@@ -13,7 +13,9 @@ description: "MNCardboard (Minnesota Cardboard, mncb) scans, sorts, prices and s
     can even sell it for you, the way <em>you</em> want it done. Scan them,
     snap them, pick them from the list, or import them.</p>
     <p class="home-hero-note">Already have your collection in another app?
-    Bring it with you. Windows, Mac and Linux.</p>
+    Bring it with you. Windows, Mac and Linux, plus an early
+    <a href="{{ '/working-build/' | relative_url }}">Android test</a>
+    (iPhone later).</p>
     {%- assign discord = site.socials | where: "name", "Discord" | first %}
     <p class="home-hero-buttons">
       <a class="button" href="{{ '/try/' | relative_url }}">Try it free</a>
@@ -100,6 +102,12 @@ Mac or Linux on the <a href="{{ '/try/' | relative_url }}">Try it page</a>
 (it's not finished, lots will change!). What's new is always on the
 <a href="{{ '/news/' | relative_url }}">News page</a>.</p>
 {% endif %}
+
+<p><strong>On Android?</strong> There's an early test of the phone app in the
+<a href="{{ '/working-build/' | relative_url }}">working build</a>. It's
+rough (it works, but it doesn't look great yet), and it isn't on Google Play
+yet, so Android asks before installing it. <strong>iPhone</strong> comes
+later.</p>
 
 <p>Want the very newest? The <a href="{{ '/working-build/' | relative_url }}">working
 build</a> is the latest code that builds and passes its tests, made every

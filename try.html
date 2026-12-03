@@ -58,9 +58,14 @@ permalink: /try/
     <a href="{{ post.url | relative_url }}">What's new in it</a>
     {%- endif %}
   </div>
+  {%- assign working_android = working.downloads | where: "system", "Android" | first %}
   <p class="try-phone" data-try-phone hidden>On a phone or tablet? mncb is for
   computers (Windows, Mac or Linux) for now. Send yourself this page and get it
-  there!</p>
+  there!
+  {%- if working_android %} <span data-try-android hidden>Or try the early
+  Android test in the <a href="{{ '/working-build/' | relative_url }}">working
+  build</a> (it's rough, and it isn't on Google Play yet).</span>{% endif %}
+  iPhone comes later.</p>
   {%- unless is_release %}
   <p class="try-expired" data-try-expired hidden>This one has stopped working
   (test builds only last {{ build.days }} days). A new one is coming, keep an eye
@@ -156,6 +161,8 @@ permalink: /try/
         mine.querySelector(".try-yours").hidden = false;
       } else if (system === "android" || system === "ios") {
         document.querySelector("[data-try-phone]").hidden = false;
+        var android = document.querySelector("[data-try-android]");
+        if (android && system === "android") android.hidden = false;
       }
     }
 
