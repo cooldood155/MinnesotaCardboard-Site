@@ -75,33 +75,60 @@ Styled Files:
   margin-top: 1.5rem;
 }
 
-// The card backs, fanned like a hand of cards
+// Four plain mncb cards (one per game), fanned like a hand of cards
 .home-hero-stack {
   position: relative;
   height: 18rem;
+}
 
-  img {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: 9.5rem;
-    height: auto;
-    border-radius: 0.6rem;
-    box-shadow: 0 10px 28px var(--shadow);
-    transform-origin: 50% 120%;
-    transition: transform 0.25s ease;
+.home-hero-card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 9.5rem;
+  aspect-ratio: 5 / 7;
+  padding: 0.9rem 0.5rem;
+  border: 0.35rem solid #fff;
+  border-radius: 0.6rem;
+  background: linear-gradient(160deg, var(--accent) 0%, #7a0f0f 100%);
+  box-shadow: 0 10px 28px var(--shadow);
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+  transform-origin: 50% 120%;
+  transition: transform 0.25s ease;
 
-    &:nth-child(1) { transform: translate(-50%, -50%) rotate(-18deg); }
-    &:nth-child(2) { transform: translate(-50%, -50%) rotate(-6deg); }
-    &:nth-child(3) { transform: translate(-50%, -50%) rotate(6deg); }
-    &:nth-child(4) { transform: translate(-50%, -50%) rotate(18deg); }
-  }
+  &:nth-child(1) { transform: translate(-50%, -50%) rotate(-18deg); }
+  &:nth-child(2) { transform: translate(-50%, -50%) rotate(-6deg); }
+  &:nth-child(3) { transform: translate(-50%, -50%) rotate(6deg); }
+  &:nth-child(4) { transform: translate(-50%, -50%) rotate(18deg); }
+}
 
-  &:hover img {
-    &:nth-child(1) { transform: translate(-50%, -50%) rotate(-26deg); }
-    &:nth-child(2) { transform: translate(-50%, -50%) rotate(-9deg); }
-    &:nth-child(3) { transform: translate(-50%, -50%) rotate(9deg); }
-    &:nth-child(4) { transform: translate(-50%, -50%) rotate(26deg); }
+.home-hero-stack:hover .home-hero-card {
+  &:nth-child(1) { transform: translate(-50%, -50%) rotate(-26deg); }
+  &:nth-child(2) { transform: translate(-50%, -50%) rotate(-9deg); }
+  &:nth-child(3) { transform: translate(-50%, -50%) rotate(9deg); }
+  &:nth-child(4) { transform: translate(-50%, -50%) rotate(26deg); }
+}
+
+// The games, as names (no logos)
+.home-games-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    padding: 1.1rem 1rem;
+    border-left: 0.3rem solid var(--accent);
+    border-radius: 0.5rem;
+    background: var(--accent-soft);
+    font-weight: 700;
   }
 }
 
@@ -417,16 +444,29 @@ Styled Files:
   dd { margin: 0; color: var(--muted); }
 }
 
+// The demo clip (only there when _config.yml has demo_clip)
+
+.home-demo-clip {
+  display: block;
+  width: 100%;
+  max-width: 56rem;
+  margin: 0 auto;
+  border-radius: 0.75rem;
+  box-shadow: 0 0.5rem 2rem rgb(0 0 0 / 25%);
+  background: #000;
+}
+
 // Phones and small tablets: one column ------------------------------------------
 
 @media (max-width: 860px) {
   .home-hero { grid-template-columns: minmax(0, 1fr); }
   .home-hero-stack { height: 15rem; }
-  .home-hero-stack img { width: 8rem; }
+  .home-hero-card { width: 8rem; }
   .home-steps,
   .home-cards,
   .home-news-list { grid-template-columns: minmax(0, 1fr); }
-  .home-games { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home-games,
+  .home-games-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 600px) {

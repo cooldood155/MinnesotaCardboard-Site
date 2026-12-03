@@ -214,6 +214,35 @@ Styled Files:
   &::after { content: " \2192"; }
 }
 
+// a test build newer than the release, folded up under it
+.try-next {
+  margin: 0 0 1rem;
+  padding: 1rem 1.25rem;
+  background: var(--panel);
+  border: 1px dashed var(--accent);
+  border-radius: 14px;
+
+  &[open] { border-style: solid; }
+
+  summary {
+    display: grid;
+    gap: 0.25rem;
+    cursor: pointer;
+    list-style: none;
+
+    &::-webkit-details-marker { display: none; }
+  }
+
+  .try-working-title::after {
+    content: " \25BE";
+    color: var(--accent);
+  }
+
+  &[open] .try-working-title::after { content: " \25B4"; }
+
+  .try-downloads { margin-top: 1rem; }
+}
+
 .try-heading { margin-top: 0; }
 
 .try-notes li { margin-bottom: 0.4rem; }

@@ -1,72 +1,90 @@
 ---
 layout: default
-title: Try it
+title: Download
+description: "Download Minnesota Cardboard for Windows, macOS or Linux. Free, for Magic, Pokémon, One Piece and Yu-Gi-Oh!."
 permalink: /try/
 ---
 {%- comment -%}
-  The newest test build, for people who just want to try mncb (no digging
-  through the news). Everything comes from _data/test_build.json, which the
-  app-updates workflow (in MinnesotaCardboard) writes every time it publishes.
-  Never edit that file by hand.
+  Where people get mncb.
+  - _data/release.json: the newest release. Made on release day with
+    .github/scripts/release_json.py (from the GitHub release's files).
+  - _data/test_build.json: the newest test build. The app-updates workflow (in
+    MinnesotaCardboard) writes it every time it publishes. Never edit it by
+    hand.
+  With a release, the release is the download, and a test build only shows
+  (folded up) when it's newer than the release. Without one, the test build is
+  the download, like before.
   The working build (newest code, not a release) gets a box under the
   downloads when there is one.
   Styles: _sass/_try.scss
 {%- endcomment -%}
 
-{%- assign build = site.data.test_build -%}
+{%- assign release = site.data.release -%}
+{%- assign test = site.data.test_build -%}
+{%- assign working = site.data.working_build -%}
+{%- if release and release.downloads.size > 0 -%}
+  {%- assign build = release -%}
+  {%- assign is_release = true -%}
+{%- else -%}
+  {%- assign build = test -%}
+  {%- assign is_release = false -%}
+{%- endif -%}
 
 <div class="try">
+  {%- if is_release %}
+  <p class="try-kicker">Free for Magic, Pokémon, One Piece and Yu-Gi-Oh!</p>
+  <h1 class="try-title">Download mncb</h1>
+  <p class="try-lead">Get Minnesota Cardboard for your computer. It's free,
+  there's no account, and your collection stays on your computer.</p>
+  {%- else %}
   <p class="try-kicker">Test build</p>
   <h1 class="try-title">Try mncb</h1>
   <p class="try-lead">Want to see where mncb is at? Grab the newest test build
   for your computer. Nothing gets installed, and it keeps its own collection
   (nothing you already have gets touched).</p>
+  {%- endif %}
 
   {%- if build and build.downloads.size > 0 %}
   {%- assign post = site.posts | where: "title", build.title | first %}
-  <div class="try-version" data-works-until="{{ build.works_until }}">
+  <div class="try-version"{% if build.works_until %} data-works-until="{{ build.works_until }}"{% endif %}>
     <span class="try-version-number">{{ build.version }}</span>
+    {%- if is_release %}
+    <span>Released {{ build.released | default: build.built | date: "%B %-d, %Y" }}</span>
+    {%- else %}
     <span>Built {{ build.built | date: "%B %-d, %Y" }}</span>
     <span data-try-until>Works until {{ build.works_until | date: "%B %-d, %Y" }}</span>
+    {%- endif %}
     {%- if post %}
     <a href="{{ post.url | relative_url }}">What's new in it</a>
     {%- endif %}
   </div>
-  <p class="try-phone" data-try-phone hidden>On a phone or tablet? Test
-  builds are for computers (Windows, Mac or Linux) for now. Send yourself this
-  page and try it there!</p>
+  <p class="try-phone" data-try-phone hidden>On a phone or tablet? mncb is for
+  computers (Windows, Mac or Linux) for now. Send yourself this page and get it
+  there!</p>
+  {%- unless is_release %}
   <p class="try-expired" data-try-expired hidden>This one has stopped working
   (test builds only last {{ build.days }} days). A new one is coming, keep an eye
   on the <a href="{{ '/news/' | relative_url }}#app">news</a>!</p>
+  {%- endunless %}
 
-  <div class="try-downloads" data-try-downloads>
-    {%- for download in build.downloads %}
-    <section class="try-download" data-system="{{ download.system | downcase }}">
-      <p class="try-yours" hidden>Your computer</p>
-      <h2>{{ download.system }}</h2>
-      <p class="try-needs">{{ download.needs }}</p>
-      <a class="try-button" href="{{ download.url }}">Download for {{ download.system }}</a>
-      <p class="try-file">{{ download.file }} ({{ download.size }})</p>
-      <ol class="try-steps">
-        {%- for step in download.steps %}
-        <li>{{ step | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
-        {%- endfor %}
-      </ol>
-      <details class="try-check">
-        <summary>Check the download (optional)</summary>
-        <p>If you want to make sure the file is exactly what was built, its
-        SHA-256 is:</p>
-        <code>{{ download.sha256 }}</code>
-      </details>
-    </section>
-    {%- endfor %}
-  </div>
+  {% include downloads.html build=build main=true %}
   {%- else %}
-  <p class="try-none">There's no test build right now. A new one is coming,
-  keep an eye on the <a href="{{ '/news/' | relative_url }}#app">news</a>!</p>
+  <p class="try-none">There's nothing to download right now. A new build is
+  coming, keep an eye on the <a href="{{ '/news/' | relative_url }}#app">news</a>!</p>
   {%- endif %}
 
-  {%- assign working = site.data.working_build %}
+  {%- if is_release and test and test.downloads.size > 0 and test.built > release.released %}
+  <details class="try-next" data-works-until="{{ test.works_until }}">
+    <summary>
+      <span class="try-working-title">Try what's next: test build {{ test.version }}</span>
+      <span class="try-working-about">Built {{ test.built | date: "%B %-d" }}, works
+      until {{ test.works_until | date: "%B %-d" }}. It keeps its own collection,
+      so it never touches {{ release.version }}'s.</span>
+    </summary>
+    {% include downloads.html build=test %}
+  </details>
+  {%- endif %}
+
   {%- if working and working.downloads.size > 0 %}
   <a class="try-working" href="{{ '/working-build/' | relative_url }}">
     <span class="try-working-title">Want the very newest?</span>
@@ -77,6 +95,22 @@ permalink: /try/
   </a>
   {%- endif %}
 
+  {%- if is_release %}
+  <h2 class="try-heading">Good to know</h2>
+  <ul class="try-notes">
+    <li><strong>Coming from a test build?</strong> Test builds keep their own
+    collection. Bring yours over with <em>Import &amp; export &gt;
+    Export…</em> in the test build, then <em>Import…</em> in {{ release.version }}.
+    Importing the same file twice never doubles anything.</li>
+    <li><strong>New to mncb?</strong> <a href="{{ '/help/getting-started/' | relative_url }}">Getting
+    started</a> walks through your first cards.</li>
+    <li><strong>Found something wrong, or have an idea?</strong>
+    <em>Help &gt; Report a Problem</em> in the app,
+    <a href="{{ site.report_url }}">tell me here</a>, or email
+    <a href="mailto:qa@mncardboard.com">qa@mncardboard.com</a>. It might
+    already be on the <a href="{{ site.board_url }}">project board</a>.</li>
+  </ul>
+  {%- else %}
   <h2 class="try-heading">Before you try it</h2>
   <ul class="try-notes">
     <li><strong>It's not finished.</strong> Lots will change, and some things
@@ -89,20 +123,23 @@ permalink: /try/
     <a href="mailto:qa@mncardboard.com">qa@mncardboard.com</a>. It might
     already be on the <a href="{{ site.board_url }}">project board</a>.</li>
   </ul>
+  {%- endif %}
 </div>
 
 <script>
   (function () {
-    // Puts the download for the visitor's computer first, and says so.
-    // Phones, tablets and Chromebooks don't get one (and phones get a note).
+    // Puts the download for the visitor's computer (or phone) first, and says
+    // so. Phones and tablets get a note when there's nothing for them.
     var downloads = document.querySelector("[data-try-downloads]");
     if (downloads) {
       var platform = ((navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "").toLowerCase();
       var agent = (navigator.userAgent || "").toLowerCase();
       var touchMac = /mac/.test(platform) && navigator.maxTouchPoints > 1; // iPads say "Mac"
       var system = "";
-      if (/android|iphone|ipad|ipod/.test(agent + " " + platform) || touchMac) {
-        document.querySelector("[data-try-phone]").hidden = false;
+      if (/android/.test(agent + " " + platform)) {
+        system = "android";
+      } else if (/iphone|ipad|ipod/.test(agent + " " + platform) || touchMac) {
+        system = "ios";
       } else if (/cros|chrome os/.test(agent + " " + platform)) {
         system = "";
       } else if (/mac/.test(platform)) {
@@ -117,14 +154,20 @@ permalink: /try/
         downloads.insertBefore(mine, downloads.firstChild);
         mine.classList.add("is-yours");
         mine.querySelector(".try-yours").hidden = false;
+      } else if (system === "android" || system === "ios") {
+        document.querySelector("[data-try-phone]").hidden = false;
       }
     }
 
-    // Says so when this test build has stopped working.
-    var version = document.querySelector("[data-works-until]");
-    if (version) {
-      var until = new Date(version.getAttribute("data-works-until") + "T23:59:59");
-      if (!isNaN(until) && new Date() > until) {
+    // Says so when a test build has stopped working (and hides a stopped
+    // "what's next" one).
+    var builds = document.querySelectorAll("[data-works-until]");
+    for (var i = 0; i < builds.length; i++) {
+      var until = new Date(builds[i].getAttribute("data-works-until") + "T23:59:59");
+      if (isNaN(until) || new Date() <= until) continue;
+      if (builds[i].classList.contains("try-next")) {
+        builds[i].hidden = true;
+      } else {
         document.querySelector("[data-try-expired]").hidden = false;
         if (downloads) downloads.classList.add("is-expired");
       }

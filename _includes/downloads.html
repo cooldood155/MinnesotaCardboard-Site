@@ -1,0 +1,31 @@
+{%- comment -%}
+  One build's downloads, one box per system. Used by /try/ for the release
+  and for a newer test build.
+    include.build  a build from _data (release.json or test_build.json)
+    include.main   true for the page's main downloads (the visitor's
+                   computer is put first, and an expired build is greyed out)
+  Styles: _sass/_try.scss
+{%- endcomment -%}
+<div class="try-downloads"{% if include.main %} data-try-downloads{% endif %}>
+  {%- for download in include.build.downloads %}
+  {%- assign system = download.system | downcase %}
+  <section class="try-download" data-system="{{ system }}">
+    <p class="try-yours" hidden>Yours</p>
+    <h2>{{ download.label | default: download.system }}</h2>
+    <p class="try-needs">{{ download.needs }}</p>
+    <a class="try-button" href="{{ download.url }}">Download for {{ download.label | default: download.system }}</a>
+    <p class="try-file">{{ download.file }} ({{ download.size }})</p>
+    <ol class="try-steps">
+      {%- for step in download.steps %}
+      <li>{{ step | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
+      {%- endfor %}
+    </ol>
+    <details class="try-check">
+      <summary>Check the download (optional)</summary>
+      <p>If you want to make sure the file is exactly what was built, its
+      SHA-256 is:</p>
+      <code>{{ download.sha256 }}</code>
+    </details>
+  </section>
+  {%- endfor %}
+</div>

@@ -57,8 +57,14 @@ Click a card to see all its prices on the right.
 **Import & export > Back Up...**. Do it every so often, and before trying
 anything big.
 
+{% if site.data.release -%}
+> **Using a test build?** It keeps its own collection (apart from your real
+> one), and stops working 30 days after it's built. Back up anything you want
+> to keep.
+{%- else -%}
 > **Careful:** A test build keeps its own collection, and stops working 30 days after
 > it's built. Back up anything you want to keep.
+{%- endif %}
 
 ## Next
 

@@ -49,6 +49,12 @@ report_url: "https://github.com/mncardboard/MNCardboard/issues/new/choose"
 # approved). Empty: /money/ says it's coming soon.
 sponsors_url: ""
 
+# The home page's demo clip (and the picture shown before it plays). Leave
+# demo_clip empty and the home page doesn't show the section at all. An MP4
+# (H.264) under ~5 MB, about 20 to 30 seconds, no sound needed.
+demo_clip: ""
+demo_poster: ""
+
 # The project board: every issue and what's being worked on (the footer, the
 # roadmap, the help pages, the home page and the build pages).
 board_url: "https://github.com/orgs/mncardboard/projects/1"

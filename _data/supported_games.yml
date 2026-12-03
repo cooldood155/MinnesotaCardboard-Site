@@ -1,8 +1,12 @@
+# The games mncb supports (home page). Names only, no logos: the games'
+# logos are their owners' trademarks (Wizards' Fan Content Policy doesn't
+# allow them without written permission). short is the name on the hero's
+# cards.
 - name: "Magic: The Gathering"
-  logo: "/assets/images/trading-card-games/mtg-logo.webp"
+  short: "Magic"
 - name: "Pokémon"
-  logo: "/assets/images/trading-card-games/pokemon-logo.webp"
+  short: "Pokémon"
 - name: "One Piece Card Game"
-  logo: "/assets/images/trading-card-games/opcg-logo.webp"
+  short: "One Piece"
 - name: "Yu-Gi-Oh!"
-  logo: "/assets/images/trading-card-games/yugioh-logo.webp"
+  short: "Yu-Gi-Oh!"

@@ -98,6 +98,23 @@ collections:
           Takes the post off the news page, the home page and the feed. Keeps
           its own page and is listed on /news/archive/.
 
+      - label: Share on socials
+        name: social
+        widget: boolean
+        default: true
+        required: false
+        hint: >-
+          Posts it to Bluesky, Discord (and X and Threads if they're set up)
+          once the site is updated. Only when the post is first published.
+
+      - label: Social text
+        name: social_text
+        widget: text
+        required: false
+        hint: >-
+          What the social posts say (the link is added for you). Leave empty to
+          use the title and the post's description.
+
       - label: Post
         name: body
         widget: markdown
