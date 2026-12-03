@@ -86,19 +86,22 @@ Styled Files:
   top: 50%;
   left: 50%;
   display: flex;
-  align-items: flex-end;
-  justify-content: center;
+  align-items: flex-start;
+  justify-content: flex-start;
   width: 9.5rem;
   aspect-ratio: 5 / 7;
-  padding: 0.9rem 0.5rem;
+  padding: 0.5rem 0.4rem;
   border: 0.35rem solid #fff;
   border-radius: 0.6rem;
   background: linear-gradient(160deg, var(--accent) 0%, #7a0f0f 100%);
   box-shadow: 0 10px 28px var(--shadow);
   color: #fff;
-  font-weight: 700;
-  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 800;
+  line-height: 1;
   transform-origin: 50% 120%;
+
+  span { writing-mode: vertical-rl; }
   transition: transform 0.25s ease;
 
   &:nth-child(1) { transform: translate(-50%, -50%) rotate(-18deg); }

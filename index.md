@@ -23,7 +23,7 @@ description: "MNCardboard (Minnesota Cardboard, mncb) scans, sorts, prices and s
   </div>
   <div class="home-hero-stack" aria-hidden="true">
     {%- for game in site.data.supported_games %}
-    <span class="home-hero-card">{{ game.short | default: game.name }}</span>
+    <span class="home-hero-card"><span>{{ game.short | default: game.name }}</span></span>
     {%- endfor %}
   </div>
 </section>
