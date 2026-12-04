@@ -47,7 +47,7 @@ $3 a month or $24 a year. It comes with selling everywhere
 
 ## 3. Supporters
 
-{% if site.sponsors_url != blank -%}
+{% if site.sponsors_url and site.sponsors_url != "" -%}
 Want to help now? [Sponsor mncb on GitHub]({{ site.sponsors_url }}). Every
 sponsor gets their name in [Credits](/credits/) (if you want).
 {%- else -%}

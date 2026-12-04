@@ -30,12 +30,12 @@ description: "MNCardboard (Minnesota Cardboard, mncb) scans, sorts, prices and s
   </div>
 </section>
 
-{% if site.demo_clip != blank %}
+{% if site.demo_clip and site.demo_clip != "" %}
 <section class="home-section home-demo">
 <h2>See it work</h2>
 
 <video class="home-demo-clip" src="{{ site.demo_clip | relative_url }}"
-  {%- if site.demo_poster != blank %} poster="{{ site.demo_poster | relative_url }}"{% endif %}
+  {%- if site.demo_poster and site.demo_poster != "" %} poster="{{ site.demo_poster | relative_url }}"{% endif %}
   autoplay muted loop playsinline controls preload="metadata">
   <a href="{{ site.demo_clip | relative_url }}">Watch the clip</a>
 </video>
