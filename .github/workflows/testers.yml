@@ -1,0 +1,53 @@
+name: Post new builds
+description: "Posts new test builds and working builds to the Discord's tester channels."
+
+# Only when a build's data changes on main (the app-updates workflow writes
+# these), or by hand to post the current one again
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "_data/test_build.json"
+      - "_data/working_build.json"
+  workflow_dispatch:
+    inputs:
+      build:
+        description: "Which build to post"
+        type: choice
+        options: ["test", "working", "both"]
+        default: "test"
+      dry_run:
+        description: "Only print what would be posted"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: testers
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - name: Get the commit before the push
+        if: github.event_name == 'push' && github.event.before != '0000000000000000000000000000000000000000'
+        run: git fetch --depth=1 origin "${{ github.event.before }}"
+      - name: Post
+        run: python3 .github/scripts/testers.py
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          BUILD: ${{ inputs.build }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          DISCORD_TESTERS_WEBHOOK: ${{ secrets.DISCORD_TESTERS_WEBHOOK }}
+          DISCORD_TESTERS_ROLE: ${{ vars.DISCORD_TESTERS_ROLE }}
+          DISCORD_WORKING_WEBHOOK: ${{ secrets.DISCORD_WORKING_WEBHOOK }}
+          DISCORD_WORKING_ROLE: ${{ vars.DISCORD_WORKING_ROLE }}
