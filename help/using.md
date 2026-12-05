@@ -151,6 +151,10 @@ it is.
 binder, deck or box with cards in it asks where they go: Unsorted, another
 place, or deleted with it. Undo brings the place back with its cards.
 
+Any of them can have a shortcut that goes straight to it from anywhere: pick
+one, then *Places > Keyboard Shortcut...* (or right click it) and press the
+keys you want. *Places > Go To* lists them all, with their keys.
+
 A card can be in more than one place: right click it > **Also In** (a deck
 it's played in, while it's kept in a binder). It's still one card: your
 collection counts it once, and the deck's count has it too. Its *Place* says
@@ -338,6 +342,16 @@ by itself when that's done (*Start Again Now* doesn't wait).
 Every table's columns can be hidden: right click the column headers. *View >
 Reset Layout* shows them all again and puts the side bar and the card panel
 back where they started.
+
+## Keyboard shortcuts
+
+Every command can have any key: *Edit > Keyboard Shortcuts* (or *Keyboard
+shortcuts* on the left). Pick one, click **Change** (or double click it), then
+press the new keys: Ctrl or Alt with a key, or an F key, Delete or Insert on
+its own. Esc keeps what it was. A key another command had comes off it (the
+page says which). **No Shortcut** takes one off, **Back to Default** gives it
+mncb's again, and **All Back to Default** does every one. They're kept on
+this computer.
 
 ## Phones
 
